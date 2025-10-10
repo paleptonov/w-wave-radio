@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" href="img/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W-Wave Radio</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo header__logo">
+        <img src="img/Logo.svg" alt="Логотип Вэйв радио">
+      </a>
+      <nav aria-label="По странице" class="nav header__nav">
+        <ul class="nav__list nav__list--header list-reset">
+          <li class="nav__item nav__item--header"><a href="#podcasts" class="nav__link nav__link--header">Подкасты</a>
+          </li>
+          <li class="nav__item nav__item--header"><a href="#broadcast" class="nav__link nav__link--header">Передачи</a>
+          </li>
+          <li class="nav__item nav__item--header"><a href="#guests" class="nav__link nav__link--header">Гости</a></li>
+          <li class="nav__item nav__item--header"><a href="#playlists" class="nav__link nav__link--header">Плейлисты</a>
+          </li>
+          <li class="nav__item nav__item--header"><a href="#about" class="nav__link nav__link--header">О нас</a></li>
+        </ul>
+      </nav>
+      <button aria-label="Найти" class="btn-reset header__btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M21 21L16.65 16.65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__container">
+        <h1 class="hero__title">
+          Радио <span class="hero__title-italic">W-Wave</span>
+        </h1>
+        <p class="hero__descr">
+          Привет, на&nbsp;связи W-Wave! Раньше мы&nbsp;были изданием, а&nbsp;теперь пробуем себя в&nbsp;разоворном
+          жанре. Говорим о&nbsp;музыке, политике, истории, науке и&nbsp;культуре. Здесь, помимо прямого
+          эфира&nbsp;&mdash; архив передач и&nbsp;многое другое:)
+        </p>
+        <a href="#" class="btn btn-reset btn-accent hero__btn">Слушать эфир</a>
+      </div>
+    </section>
+    <section class="podcasts" id="podcasts">
+      <div class="container">
+        <h2 class="title podcasts__title">Подкасты</h2>
+        <ul class="list-reset podcasts__list">
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-1_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-1.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">15:43</span>
+                <h3 class="subtitle podcasts__subtitle">Европа. XIX век</h3>
+                <span class="podcasts__autor">Дмитрий Гутенберг</span>
+              </div>
+              <span class="podcasts__date">14 июня</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-2_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-2.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">5:32</span>
+                <h3 class="subtitle podcasts__subtitle">О музыке</h3>
+                <span class="podcasts__autor">Дмитрий Гутенберг</span>
+              </div>
+              <span class="podcasts__date">11 июня</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-3_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-3.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">8:54</span>
+                <h3 class="subtitle podcasts__subtitle">Люди сегодня</h3>
+                <span class="podcasts__autor">Анна Васильева</span>
+              </div>
+              <span class="podcasts__date">8 июня</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-4_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-4.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">9:04</span>
+                <h3 class="subtitle podcasts__subtitle">Хэллоу, Африка!</h3>
+                <span class="podcasts__autor">Пётр Дмитриевский</span>
+              </div>
+              <span class="podcasts__date">5 июня</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-5_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-5.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">7:03</span>
+                <h3 class="subtitle podcasts__subtitle">Обо всём</h3>
+                <span class="podcasts__autor">Пётр Дмитриевский</span>
+              </div>
+              <span class="podcasts__date">2 июня</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-6_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-6.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">9:15</span>
+                <h3 class="subtitle podcasts__subtitle">Физика цвета</h3>
+                <span class="podcasts__autor">Татьяна Флеганова</span>
+              </div>
+              <span class="podcasts__date">28 мая</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-7_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-7.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">16:04</span>
+                <h3 class="subtitle podcasts__subtitle">Источник звука</h3>
+                <span class="podcasts__autor">Пётр Дмитриевский</span>
+              </div>
+              <span class="podcasts__date">22 мая</span>
+            </a>
+          </li>
+          <li class="podcasts__item">
+            <a href="#" class="podcasts__link">
+              <picture>
+                <source srcset="img/podcasts-img-8_mob.jpg" media="(max-width: 576px)">
+                <img src="img/podcasts-img-8.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="podcasts__text">
+                <span class="podcasts__time" aria-hidden="true">6:55</span>
+                <h3 class="subtitle podcasts__subtitle">Правила этикета</h3>
+                <span class="podcasts__autor">Татьяна Флеганова</span>
+              </div>
+              <span class="podcasts__date">18 мая</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="broadcast" id="broadcast">
+      <div class="container broadcast__container">
+        <h2 class="title broadcast__title">Передачи</h2>
+        <div class="broadcast__wrapper">
+          <div class="broadcast__archive">
+            <a href="#" class="btn btn-reset broadcast__btn">Архив</a>
+            <p class="broadcast__descr">
+              В&nbsp;архив попадают все передачи, которые вы&nbsp;пропустили! Enjoy:)
+            </p>
+          </div>
+          <ul class="list-reset broadcast__list">
+            <li class="broadcast__item">
+              <img src="img/broadcast-img-1.jpg" alt aria-hidden="true">
+              <div class="broadcast__text">
+                <h3 class="subtitle broadcast__subtitle">О людях и книгах</h3>
+                <p class="broadcast__date">Анонсируется отдельно</p>
+                <a href="#" class="broadcast__link">Подробнее<svg width="21" height="8" viewBox="0 0 21 8" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.3536 4.35355C20.5488 4.15829 20.5488 3.84171 20.3536 3.64645L17.1716 0.464466C16.9763 0.269204 16.6597 0.269204 16.4645 0.464466C16.2692 0.659728 16.2692 0.976311 16.4645 1.17157L19.2929 4L16.4645 6.82843C16.2692 7.02369 16.2692 7.34027 16.4645 7.53553C16.6597 7.7308 16.9763 7.7308 17.1716 7.53553L20.3536 4.35355ZM0 4.5H20V3.5H0V4.5Z"
+                      fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="broadcast__item">
+              <img src="img/broadcast-img-2.jpg" alt aria-hidden="true">
+              <div class="broadcast__text">
+                <h3 class="subtitle broadcast__subtitle">Графомания td</h3>
+                <p class="broadcast__date">По понедельникам в 10:00</p>
+                <a href="#" class="broadcast__link">Подробнее<svg width="21" height="8" viewBox="0 0 21 8" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.3536 4.35355C20.5488 4.15829 20.5488 3.84171 20.3536 3.64645L17.1716 0.464466C16.9763 0.269204 16.6597 0.269204 16.4645 0.464466C16.2692 0.659728 16.2692 0.976311 16.4645 1.17157L19.2929 4L16.4645 6.82843C16.2692 7.02369 16.2692 7.34027 16.4645 7.53553C16.6597 7.7308 16.9763 7.7308 17.1716 7.53553L20.3536 4.35355ZM0 4.5H20V3.5H0V4.5Z"
+                      fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="broadcast__item">
+              <img src="img/broadcast-img-3.jpg" alt aria-hidden="true">
+              <div class="broadcast__text">
+                <h3 class="subtitle broadcast__subtitle">Не Рим, не Троя</h3>
+                <p class="broadcast__date">По вторникам в 12:00</p>
+                <a href="#" class="broadcast__link">Подробнее<svg width="21" height="8" viewBox="0 0 21 8" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.3536 4.35355C20.5488 4.15829 20.5488 3.84171 20.3536 3.64645L17.1716 0.464466C16.9763 0.269204 16.6597 0.269204 16.4645 0.464466C16.2692 0.659728 16.2692 0.976311 16.4645 1.17157L19.2929 4L16.4645 6.82843C16.2692 7.02369 16.2692 7.34027 16.4645 7.53553C16.6597 7.7308 16.9763 7.7308 17.1716 7.53553L20.3536 4.35355ZM0 4.5H20V3.5H0V4.5Z"
+                      fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="broadcast__item">
+              <img src="img/broadcast-img-4.jpg" alt aria-hidden="true">
+              <div class="broadcast__text">
+                <h3 class="subtitle broadcast__subtitle">Эрудит</h3>
+                <p class="broadcast__date">По пятницам в 17:00</p>
+                <a href="#" class="broadcast__link">Подробнее<svg width="21" height="8" viewBox="0 0 21 8" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.3536 4.35355C20.5488 4.15829 20.5488 3.84171 20.3536 3.64645L17.1716 0.464466C16.9763 0.269204 16.6597 0.269204 16.4645 0.464466C16.2692 0.659728 16.2692 0.976311 16.4645 1.17157L19.2929 4L16.4645 6.82843C16.2692 7.02369 16.2692 7.34027 16.4645 7.53553C16.6597 7.7308 16.9763 7.7308 17.1716 7.53553L20.3536 4.35355ZM0 4.5H20V3.5H0V4.5Z"
+                      fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="broadcast__item">
+              <picture>
+                <source srcset="img/broadcast-img-5-320.jpg" media="(max-width: 576px)">
+                <img src="img/broadcast-img-5.jpg" alt aria-hidden="true">
+              </picture>
+              <div class="broadcast__text">
+                <h3 class="subtitle broadcast__subtitle">Тонкости эпох</h3>
+                <p class="broadcast__date">По субботам в 10:00</p>
+                <a href="#" class="broadcast__link">Подробнее<svg width="21" height="8" viewBox="0 0 21 8" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.3536 4.35355C20.5488 4.15829 20.5488 3.84171 20.3536 3.64645L17.1716 0.464466C16.9763 0.269204 16.6597 0.269204 16.4645 0.464466C16.2692 0.659728 16.2692 0.976311 16.4645 1.17157L19.2929 4L16.4645 6.82843C16.2692 7.02369 16.2692 7.34027 16.4645 7.53553C16.6597 7.7308 16.9763 7.7308 17.1716 7.53553L20.3536 4.35355ZM0 4.5H20V3.5H0V4.5Z"
+                      fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+            <li class="broadcast__item">
+              <img src="img/broadcast-img-6.jpg" alt aria-hidden="true">
+              <div class="broadcast__text">
+                <h3 class="subtitle broadcast__subtitle">Живые мысли</h3>
+                <p class="broadcast__date">По воскресеньям в 15:30</p>
+                <a href="#" class="broadcast__link">Подробнее<svg width="21" height="8" viewBox="0 0 21 8" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.3536 4.35355C20.5488 4.15829 20.5488 3.84171 20.3536 3.64645L17.1716 0.464466C16.9763 0.269204 16.6597 0.269204 16.4645 0.464466C16.2692 0.659728 16.2692 0.976311 16.4645 1.17157L19.2929 4L16.4645 6.82843C16.2692 7.02369 16.2692 7.34027 16.4645 7.53553C16.6597 7.7308 16.9763 7.7308 17.1716 7.53553L20.3536 4.35355ZM0 4.5H20V3.5H0V4.5Z"
+                      fill="currentColor" />
+                  </svg>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="guests" id="guests">
+      <div class="container">
+        <h2 class="title guests__title">Гости</h2>
+        <p class="guests__descr">У нас бывают:</p>
+        <p class="guests__descr guests__descr--bottom">Блогеры, арт-критики и&nbsp;деятели искусства, музыканты, молодые
+          учёные
+          и&nbsp;люди
+          науки, историки, филологи и&nbsp;много других интересных гостей!</p>
+        <ul class="list-reset guests__list">
+          <li class="guests__item">
+            <img src="img/Olga_Martynova.jpg" alt="Фото Мартыновой">
+            <div class="guests__text">
+              <h3 class="subtitle guests__subtitle">Ольга Мартынова</h3>
+              <p class="guests__descr-story">Российский искусствовед, арт-критик, куратор выставок, дизайнер, кандидат
+                культурологии. Арт-критик газеты &laquo;Коммерсантъ&raquo;. Ведёт активную блогерскую деятельность как
+                куратор музея &laquo;Гараж&raquo;, коим является с&nbsp;2016&nbsp;года.</p>
+              <a href="#" class="btn btn-reset guests__btn">Эфиры с гостем</a>
+            </div>
+          </li>
+          <li class="guests__item">
+            <img src="img/Denis_Grishin.jpg" alt="Фото Гришина">
+            <div class="guests__text">
+              <h3 class="subtitle guests__subtitle">Денис Гришин</h3>
+              <p class="guests__descr-story">Однозначно, элементы политического процесса являются только методом
+                политического участия и&nbsp;смешаны с&nbsp;не&nbsp;уникальными данными до&nbsp;степени совершённой
+                неузнаваемости, из-за чего возрастает их&nbsp;статус бесполезности.</p>
+              <a href="#" class="btn btn-reset guests__btn">Эфиры с гостем</a>
+            </div>
+          </li>
+          <li class="guests__item">
+            <img src="img/Olga_Martynova-2.jpg" alt="Фото Мартыновой">
+            <div class="guests__text">
+              <h3 class="subtitle guests__subtitle">Ольга Мартынова</h3>
+              <p class="guests__descr-story">С&nbsp;другой стороны, высококачественный прототип будущего проекта
+                выявляет срочную потребность дальнейших направлений развития. В&nbsp;рамках спецификации современных
+                стандартов, реплицированные с&nbsp;зарубежных источников.</p>
+              <a href="#" class="btn btn-reset guests__btn">Эфиры с гостем</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="playlists" id="playlists">
+      <div class="container playlists__container flex">
+        <div class="playlists__text">
+          <h2 class="title playlists__title">Плейлисты</h2>
+          <p class="playlists__descr">
+            Раздел &laquo;Плейлисты&raquo; может содержать информацию, не&nbsp;предназначенную для несовершеннолетних
+          </p>
+          <p class="playlists__copy">&copy;&nbsp;2021&nbsp;l W-Wave</p>
+          <img src="img/18.png" alt aria-hidden="true">
+        </div>
+        <ul class="list-reset playlists__list flex">
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-1.jpg" alt="Фото группы Плохо">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Ploho</h3>
+                <span class="playlists__albums">3 последних альбома</span>
+              </div>
+              <img src="img/playlists-img-ru.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-2.jpg" alt="Фото группы Молчат Дома">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Molchat Doma</h3>
+                <span class="playlists__albums">Все песни</span>
+              </div>
+              <img src="img/playlists-img-ru.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-3.jpg" alt="Фото группы Моторама">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Motorama</h3>
+                <span class="playlists__albums">Все синглы</span>
+              </div>
+              <img src="img/playlists-img-ru.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-4.jpg" alt="Фото группы Хьюман Тетрис">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Human Tetris</h3>
+                <span class="playlists__albums">3 последних альбома</span>
+              </div>
+              <img src="img/playlists-img-ru.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-5.jpg" alt="Фото группы Буерак">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Буерак</h3>
+                <span class="playlists__albums">Все EP</span>
+              </div>
+              <img src="img/playlists-img-ru.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-6.jpg" alt="Фото группы Июльские Дни">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Июльские Дни</h3>
+                <span class="playlists__albums">Альбом «Колокол»</span>
+              </div>
+              <img src="img/playlists-img-ru.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-7.jpg" alt="Фото группы Джой Дивижн">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Joy Division</h3>
+                <span class="playlists__albums">Лучшее за всё время</span>
+              </div>
+              <img src="img/playlists-img-uk.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-8.jpg" alt="Фото группы Зэ Кеур">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">The Cure</h3>
+                <span class="playlists__albums">Лучшее за всё время</span>
+              </div>
+              <img src="img/playlists-img-uk.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-9.jpg" alt="Фото группы Зэ Смитс">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">The Smiths</h3>
+                <span class="playlists__albums">Период 1984–1988</span>
+              </div>
+              <img src="img/playlists-img-uk.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-10.jpg" alt="Фото группы Нью Ордер">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">New Order</h3>
+                <span class="playlists__albums">Хиты</span>
+              </div>
+              <img src="img/playlists-img-uk.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-11.jpg" alt="Фото группы Бохос">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Bauhaus</h3>
+                <span class="playlists__albums">Все синглы</span>
+              </div>
+              <img src="img/playlists-img-uk.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+          <li class="playlists__item">
+            <a href="#" class="playlists__link">
+              <img class="playlists__img" src="img/playlists-img-12.jpg" alt="Фото группы Ган Ов Фор">
+              <div class="playlists__text-wrap">
+                <h3 class="subtitle playlists__subtitle">Gang Of Four</h3>
+                <span class="playlists__albums">3 последних альбома</span>
+              </div>
+              <img src="img/playlists-img-uk.jpg" alt aria-hidden="true" class="playlists__flag">
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="adv">
+      <div class="container adv__container">
+        <div class="adv__img">
+          <img class="adv__img-radio" src="img/radio.png" alt="Фото Радиоприемника">
+          <img class="adv__img-stickr" src="img/radio-stickr.svg" alt aria-hidden="true">
+        </div>
+        <div class="adv__text">
+          <h2 class="title adv__title">Будь с&nbsp;нами на&nbsp;одной волне!</h2>
+          <div class="adv__descrwrap">
+            <p class="adv__descr">
+              Друзья, рады представить вам продукт нашего производства! Да-да, несмотря на&nbsp;то, что мы&nbsp;только
+              начали свой путь радиовещателей, нам хочется, чтобы вы&nbsp;могли как следует нас расслышать:)
+            </p>
+            <p class="adv__descr">
+              Итак, встречайте! Портативный радиоприёмник-колонка W-Wave 1.0&nbsp;xm. Тщательный подбор всех делатей,
+              ручная
+              сборка, качественный звук. Пока доступно только 60&nbsp;штук в&nbsp;3&nbsp;цветах, но&nbsp;мы&nbsp;активно
+              трудимся над новыми партиями и&nbsp;дизайном. Спешите приобрести!
+            </p>
+          </div>
+          <p class="adv__price">2&nbsp;800&nbsp;₽</p>
+          <a href="https://market.yandex.ru" target="_blank" class="btn btn-reset adv__btn">
+            <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_149199_385)">
+                <path class="adv__btn-svg1"
+                  d="M10.5 20C16.0228 20 20.5 15.5228 20.5 9.99998C20.5 4.47714 16.0228 0 10.5 0C4.97724 0 0.5 4.47714 0.5 9.99998C0.5 15.5228 4.97724 20 10.5 20Z"
+                  fill="#F0D288" />
+                <path class="adv__btn-svg2"
+                  d="M17.4385 4.54391L13.7295 3.17676L8.3957 10.8637L8.92677 7.3751L6.02058 5.68219L0.67395 12.1141C0.924269 13.3858 1.4102 14.5718 2.08387 15.6239L5.27373 11.7711L4.09993 16.2962L7.73707 17.6271L13.1408 9.8464L11.9569 14.2958L14.9033 16.0179L20.558 10.3174C20.5592 10.2534 20.5599 10.1889 20.5599 10.1246C20.5599 8.78258 20.3017 7.50132 19.8329 6.32896L16.5482 9.6538L17.4385 4.54391Z"
+                  fill="#121723" />
+              </g>
+              <defs>
+                <clippath id="clip0_149199_385">
+                  <rect x="0.5" width="20" height="20" rx="10" fill="white" />
+                </clippath>
+              </defs>
+            </svg>
+            Купить на&nbsp;Яндекс.Маркет</a>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="container about__container flex">
+        <div class="about__wrapper">
+          <div class="about__text">
+            <h2 class="title about__title">О нас</h2>
+            <p class="about__descr about__descr--top">Приём-приём! Как слышно? Мы&nbsp;уже в&nbsp;эфире? Отлично,
+              поехали!</p>
+            <p class="about__descr">Друзья, мы&nbsp;будем очень рады, если вы&nbsp;поможете стать нам лучше. Нам важен
+              каждый слушатель, поэтому вы&nbsp;можете поделиться обратной связью о&nbsp;наших предеачах, темах,
+              подборках
+              и&nbsp;вообще обо всём! Это можно сделать либо написав нам в&nbsp;форме ниже, либо кликнув на&nbsp;наши
+              соцсети в&nbsp;подвале сайта. Спасибо! Услышимся!:)</p>
+          </div>
+          <picture>
+            <source srcset="img/about-bg-1024.png" media="(max-width: 1200px)">
+            <img class="about__bg" src="img/about-bg-desc.png" alt aria-hidden="true">
+          </picture>
+        </div>
+        <ul class="list-reset about__list">
+          <li class="about__item">
+            <picture>
+              <source srcset="img/Dmitry_Gutenberg.jpg" media="(max-width: 992px)">
+              <source srcset="img/Dmitry_Gutenberg-1024.jpg" media="(max-width: 1200px)">
+              <img src="img/Dmitry_Gutenberg.jpg" alt="Фото Гутенберга" class="about__img">
+            </picture>
+            <h3 class="subtitle about__subtitle">Дмитрий Гутенберг</h3>
+            <p class="about__descr-autor">Эксперт (ну, почти) по&nbsp;всем вопросам (почти)</p>
+          </li>
+          <li class="about__item">
+            <picture>
+              <source srcset="img/Anna_Vasil'eva-320.jpg" media="(max-width: 576px)">
+              <source srcset="img/Anna_Vasil'eva.jpg" media="(max-width: 992px)">
+              <source srcset="img/Anna_Vasil'eva-1024.jpg" media="(max-width: 1200px)">
+              <img src="img/Anna_Vasil'eva.jpg" alt="Фото Васильевой" class="about__img">
+            </picture>
+            <h3 class="subtitle about__subtitle">Анна Васильева</h3>
+            <p class="about__descr-autor">Как я&nbsp;здесь оказалась? А&nbsp;главное&nbsp;&mdash; зачем?</p>
+          </li>
+          <li class="about__item">
+            <picture>
+              <source srcset="img/Petr_Dmitrievsky-320.jpg" media="(max-width: 576px)">
+              <source srcset="img/Petr_Dmitrievsky-768.jpg" media="(max-width: 992px)">
+              <source srcset="img/Petr_Dmitrievsky-1024.jpg" media="(max-width: 1200px)">
+              <img src="img/Petr_Dmitrievsky.jpg" alt="Фото Дмитриевского" class="about__img">
+            </picture>
+            <h3 class="subtitle about__subtitle">Пётр Дмитриевский</h3>
+            <p class="about__descr-autor">Господа! Внимание! Благодарю за&nbsp;внимание!</p>
+          </li>
+          <li class="about__item">
+            <picture>
+              <source srcset="img/Tanja_Fleganova-768.jpg" media="(max-width: 992px)">
+              <source srcset="img/Tanja_Fleganova-1024.jpg" media="(max-width: 1200px)">
+              <img src="img/Tanja_Fleganova.jpg" alt="Фото Флегановой" class="about__img">
+            </picture>
+            <h3 class="subtitle about__subtitle">Татьяна Флеганова</h3>
+            <p class="about__descr-autor">Одна я&nbsp;в&nbsp;пальто стою красивая, а&nbsp;вокруг...</p>
+          </li>
+        </ul>
+        <form action="https://jsonplaceholder.typicode.com/posts" method="post" class="form flex">
+          <label class="form__label form__label--textarea">
+            <span class="visually-hidden">Введите сообщение</span>
+            <textarea class="form__input form__input--textarea" name="comment" placeholder="Что скажете?" required
+              minlength="3"></textarea>
+            <span class="form__warning" aria-hidden="true">Ошибка</span>
+          </label>
+          <label class="form__label">
+            <span class="visually-hidden">Введите имя</span>
+            <input type="text" class="form__input" placeholder="Имя" name="name" required
+              pattern="^[A-Za-zА-Яа-яЁё\s]{2,}">
+            <span class="form__warning" aria-hidden="true">Ошибка</span>
+          </label>
+          <label class="form__label">
+            <span class="visually-hidden">Введите адрес электронной почты</span>
+            <input type="email" class="form__input" placeholder="Email" name="email" required>
+            <span class="form__warning" aria-hidden="true">Ошибка</span>
+          </label>
+          <div class="form__wrapper">
+            <button class="btn btn-reset btn-accent form__btn">Отправить</button>
+            <label class="checkbox">
+              <span class="visually-hidden">Чекбокс</span>
+              <input type="checkbox" class="checkbox__input" name="checkbox" required>
+              <span class="checkbox__text">Согласен на обработку персональных данных</span>
+            </label>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__social">
+        <a href="#" class="logo footer__logo">
+          <img src="img/Logo-footer.svg" alt="Логотип Вэйв радио">
+        </a>
+        <ul class="list-reset social-list">
+          <li class="social-list__item">
+            <a aria-label="Ютьюб" href="#" class="social-list__link"><svg width="20" height="16" viewBox="0 0 20 16"
+                fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M19.543 2.498C20 4.28 20 8 20 8C20 8 20 11.72 19.543 13.502C19.289 14.487 18.546 15.262 17.605 15.524C15.896 16 10 16 10 16C10 16 4.107 16 2.395 15.524C1.45 15.258 0.708 14.484 0.457 13.502C2.98023e-08 11.72 0 8 0 8C0 8 2.98023e-08 4.28 0.457 2.498C0.711 1.513 1.454 0.738 2.395 0.476C4.107 -1.78814e-07 10 0 10 0C10 0 15.896 -1.78814e-07 17.605 0.476C18.55 0.742 19.292 1.516 19.543 2.498ZM8 11.5L14 8L8 4.5V11.5Z" />
+              </svg>
+            </a>
+          </li>
+          <li class="social-list__item">
+            <a aria-label="Одноклассники" href="#" class="social-list__link"><svg width="20" height="20"
+                viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M8.23378 6.14624C8.23378 7.0928 9.05694 7.86023 10.0724 7.86023C11.088 7.86023 11.9111 7.0928 11.9111 6.14624C11.9111 5.19968 11.088 4.43231 10.0724 4.43231C9.05694 4.43231 8.23378 5.19968 8.23378 6.14624Z" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M6 0C2.68629 0 0 2.68629 0 6V14C0 17.3137 2.68629 20 6 20H14C17.3137 20 20 17.3137 20 14V6C20 2.68629 17.3137 0 14 0H6ZM5.62436 6.14617C5.62436 3.85633 7.61571 2 10.0724 2C12.5292 2 14.5206 3.85633 14.5206 6.14617C14.5206 8.43606 12.5292 10.2925 10.0724 10.2925C7.61571 10.2925 5.62436 8.43606 5.62436 6.14617ZM14.5472 12.4252C14.4907 12.4674 13.4236 13.2535 11.6427 13.5916L14.3307 16.0748C14.8034 16.5147 14.804 17.2285 14.3321 17.6691C13.8602 18.1097 13.0946 18.1104 12.6216 17.6704L10.012 15.3016L7.64177 17.6552C7.4046 17.8846 7.08805 18 6.77109 18C6.46897 18 6.16645 17.8952 5.93169 17.6842C5.45075 17.252 5.43691 16.5384 5.90062 16.0902L8.4519 13.6048C6.62134 13.2746 5.51009 12.468 5.45295 12.4252C4.93171 12.0357 4.84811 11.3262 5.26591 10.8404C5.6839 10.3547 6.44492 10.2767 6.96616 10.6662C6.97719 10.6744 8.13936 11.4883 10.012 11.4895C11.8847 11.4883 13.0228 10.6744 13.0338 10.6662C13.5551 10.2767 14.3163 10.3547 14.7341 10.8404C15.1519 11.3262 15.0683 12.0357 14.5472 12.4252Z" />
+              </svg>
+            </a>
+          </li>
+          <li class="social-list__item">
+            <a aria-label="Вконтакте" href="#" class="social-list__link"><svg width="20" height="20" viewBox="0 0 20 20"
+                fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M0 6C0 2.68652 2.68652 0 6 0H14C17.3135 0 20 2.68652 20 6V14C20 17.3135 17.3135 20 14 20H6C2.68652 20 0 17.3135 0 14V6ZM15.3438 11.4473C15.7139 11.7778 16.0845 12.1089 16.4121 12.4795C16.5415 12.626 16.6665 12.7754 16.7769 12.9346C16.835 13.0181 16.8892 13.104 16.938 13.1934C17.0425 13.3848 17.0439 13.5859 16.9727 13.7383C16.9058 13.8809 16.7754 13.981 16.606 13.9917L14.4209 13.9912C13.8569 14.0356 13.4077 13.8208 13.0293 13.4575C12.7271 13.1675 12.4468 12.8584 12.1558 12.5586C12.0366 12.4355 11.9116 12.3198 11.7622 12.2285C11.5962 12.1265 11.4419 12.0991 11.3086 12.1455C11.2031 12.1821 11.1104 12.2656 11.0352 12.3955C10.8613 12.6938 10.8213 13.0244 10.8047 13.3564C10.7812 13.8418 10.6255 13.9688 10.1089 13.9917C9.00439 14.0405 7.95654 13.8823 6.98242 13.3574C6.12305 12.8945 5.45801 12.2417 4.87842 11.502C3.75 10.0601 2.88574 8.47754 2.10938 6.84912C1.93457 6.48242 2.0625 6.28662 2.4917 6.27881C3.20459 6.26611 3.91797 6.26758 4.63086 6.27832C4.9209 6.28271 5.11279 6.43896 5.22461 6.69727C5.60986 7.59082 6.08203 8.44092 6.67432 9.229L6.78369 9.37207C6.90918 9.53174 7.04541 9.68262 7.22217 9.79688C7.4751 9.96045 7.66797 9.90625 7.7876 9.64014C7.86377 9.4707 7.89697 9.28955 7.91357 9.1084C7.97021 8.4873 7.97705 7.86621 7.87891 7.24756C7.81787 6.86035 7.58643 6.61035 7.17725 6.53711C6.96826 6.49951 6.99902 6.42676 7.10059 6.31445C7.27637 6.12061 7.44141 6.00049 7.771 6.00049L10.2397 6C10.6284 6.07178 10.7158 6.23633 10.7686 6.60596L10.771 9.19092C10.7661 9.33398 10.8472 9.75781 11.1191 9.85107C11.3374 9.91895 11.4814 9.75391 11.6118 9.62402C12.2036 9.03174 12.6255 8.33301 13.0034 7.60986C13.1699 7.29102 13.314 6.96094 13.4536 6.63037C13.5024 6.51562 13.5635 6.42822 13.6455 6.36816C13.7378 6.30029 13.8564 6.26758 14.0117 6.26953L16.3887 6.27246C16.4585 6.27246 16.5298 6.27295 16.5991 6.28418C16.8101 6.31836 16.9404 6.37939 16.9985 6.4834C17.0503 6.57666 17.0439 6.70508 16.9854 6.87939C16.7979 7.43555 16.4399 7.90283 16.0835 8.36768L16.041 8.42334C15.6436 8.94092 15.2202 9.43994 14.8271 9.95996C14.4658 10.4346 14.4941 10.6738 14.9429 11.0864C15.0752 11.208 15.2095 11.3276 15.3438 11.4473Z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <nav aria-label="По странице" class="nav footer__nav">
+        <ul class="nav__list nav__list--footer list-reset">
+          <li class="nav__item nav__item--footer"><a href="#podcasts" class="nav__link nav__link--footer">Подкасты</a>
+          </li>
+          <li class="nav__item nav__item--footer"><a href="#broadcast" class="nav__link nav__link--footer">Передачи</a>
+          </li>
+          <li class="nav__item nav__item--footer"><a href="#guests" class="nav__link nav__link--footer">Гости</a></li>
+          <li class="nav__item nav__item--footer"><a href="#playlists" class="nav__link nav__link--footer">Плейлисты</a>
+          </li>
+          <li class="nav__item nav__item--footer"><a href="#" class="nav__link nav__link--footer">Сетка</a></li>
+          <li class="nav__item nav__item--footer"><a href="#about" class="nav__link nav__link--footer">О нас</a></li>
+          <li class="nav__item nav__item--footer"><a href="#" class="nav__link nav__link--footer">Новости</a></li>
+          <li class="nav__item nav__item--footer"><a href="#" class="nav__link nav__link--footer">Блоги</a></li>
+          <li class="nav__item nav__item--footer"><a href="#" class="nav__link nav__link--footer">Топы</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__copy">W-WAVE &reg; 2023</p>
+  </footer>
+</body>
+
+</html>
